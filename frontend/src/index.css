@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --green: #00d26a;
+    --red: #ff4757;
+    --blue: #1e90ff;
+    --neutral: #a4b0be;
+  }
+
+  body {
+    @apply bg-background text-text-primary font-sans antialiased;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-text-muted;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-border rounded-xl p-6;
+  }
+
+  .btn-primary {
+    @apply bg-blue text-white px-4 py-2 rounded-lg font-medium hover:opacity-90 transition-opacity;
+  }
+
+  .btn-secondary {
+    @apply bg-surface border border-border text-text-primary px-4 py-2 rounded-lg font-medium hover:bg-surface-hover transition-colors;
+  }
+
+  .input-field {
+    @apply bg-background border border-border rounded-lg px-3 py-2 text-text-primary placeholder-text-muted focus:outline-none focus:border-blue transition-colors w-full;
+  }
+
+  .pnl-positive {
+    @apply text-green font-mono;
+  }
+
+  .pnl-negative {
+    @apply text-red font-mono;
+  }
+
+  .pnl-neutral {
+    @apply text-neutral font-mono;
+  }
+}
